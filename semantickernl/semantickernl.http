@@ -1,0 +1,6 @@
+@semantickernl_HostAddress = http://localhost:5128
+
+GET {{semantickernl_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
